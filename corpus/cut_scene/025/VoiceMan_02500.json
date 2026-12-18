@@ -53,7 +53,7 @@
     { "gameKey": "cut_scene/025/VoiceMan_02500#TEXT_VOICEMAN_02500_200230_MIDGARDSORMR", "hash": "93B5544535A195DE", "target": "Smocza Pieśń zwiastuje początek... i koniec." },
     { "gameKey": "cut_scene/025/VoiceMan_02500#TEXT_VOICEMAN_02500_300010_LUCIA", "hash": "4CCC17B9A61A011B", "target": "<if(gnum4,Przyjaciółko,Przyjacielu)>! Ledwie mogę w to uwierzyć! Stanąć naprzeciw smoczego władcy i wyjść z tego z życiem!" },
     { "gameKey": "cut_scene/025/VoiceMan_02500#TEXT_VOICEMAN_02500_300020_LUCIA", "hash": "FE72DCA8EC93B13A", "target": "Dziękuję Halone za twoje ocalenie. To nasz jedyny powód do radości." },
-    { "gameKey": "cut_scene/025/VoiceMan_02500#TEXT_VOICEMAN_02500_300030_LUCIA", "hash": "A08148BA3F166986", "target": "Twoje spotkanie z Strażnika Jeziora potwierdziło nasze obawy. Wielki wyrm ryknął, a niewiele znaczy, czy był to jeden z dwóch żyjących w Eorzei, czy jakiś inny..." },
+    { "gameKey": "cut_scene/025/VoiceMan_02500#TEXT_VOICEMAN_02500_300030_LUCIA", "hash": "A08148BA3F166986", "target": "Twoje spotkanie ze Strażnikiem Jeziora potwierdziło nasze obawy. Wielki wyrm ryknął, a niewiele znaczy, czy był to jeden z dwóch żyjących w Eorzei, czy jakiś inny..." },
     { "gameKey": "cut_scene/025/VoiceMan_02500#TEXT_VOICEMAN_02500_300040_LUCIA", "hash": "54294354DE817B2A", "target": "Drawianie nadciągają." },
     { "gameKey": "cut_scene/025/VoiceMan_02500#TEXT_VOICEMAN_02500_300050_ALPHINAUD", "hash": "B235B9FF6C4F51DF", "target": "Słyszałem, że Ishgard ma magiczne zabezpieczenia przed drawańskim atakiem, choć nie znam ich dokładnej natury." },
     { "gameKey": "cut_scene/025/VoiceMan_02500#TEXT_VOICEMAN_02500_300060_ALPHINAUD", "hash": "7C37B26897ABEA3F", "target": "Czy wystarczą, by odeprzeć wielkie siły?" },
